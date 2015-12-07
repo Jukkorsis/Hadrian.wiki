@@ -1,5 +1,5 @@
 **host.detailsUrl**
-* Hadrian uses this url to request secondary details about a host. For more information see ###
+* Hadrian uses this url to request secondary details about a host. For more information see (Secondary Host Details)[Secondary-Host-Details]
 
 **logback.filename**
 * Default: logback.xml
