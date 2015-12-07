@@ -1,7 +1,6 @@
 Welcome to the Hadrian wiki!
 
-* Installation
-* [Configuration](https://github.com/Jukkorsis/Hadrian/wiki/Configuration)
+* [Installation](Installation)
 * [Configuration](Configuration)
-* Web Hooks
-* Secondary Host Details
+* [Web Hooks](Web Hooks)
+* [Secondary Host Details](Secondary Host Details)
