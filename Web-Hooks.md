@@ -9,7 +9,7 @@ There are four web hook URLs that need to be configured, each for a different ty
 
 The body of the POST call is as follows, with attributes newService, host, newHost, vip, and newVip populated only when required.
 
-    [
+    {
     id: "###",
     type: "service | host | vip | hostvip",
     operation: "create | update | delete",
@@ -24,7 +24,7 @@ The body of the POST call is as follows, with attributes newService, host, newHo
     newHost: { },
     vip: { },
     newVip: { }
-    ]
+    }
 
 The attributes service and newService have the following structure.
 
@@ -55,7 +55,7 @@ The attributes host and newHost have the following structure.
     version: "----"
     }
 
-The attributes vipand newVip have the following structure.
+The attributes vip and newVip have the following structure.
 
     {
     vipId: "----",
